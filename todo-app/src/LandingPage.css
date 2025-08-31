@@ -1,0 +1,36 @@
+.landing-container {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.landing-container h1 {
+  color: #3498db; /* Blue theme */
+  margin-bottom: 20px;
+  font-size: 2.5em;
+}
+
+.landing-container p {
+  color: #555;
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.landing-container button {
+  padding: 12px 25px;
+  background-color: #e74c3c; /* Red theme */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease;
+}
+
+.landing-container button:hover {
+  background-color: #c0392b;
+}
